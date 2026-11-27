@@ -1,6 +1,7 @@
 # Cuphead / Duet
 
 An online co-op mod for Cuphead 1.3.4 on Steam for Windows. Each player uses their own PC and keyboard. Join via a Steam invite or a lobby code.
+!!! A very buggy mod; it’s still being fixed.
 
 ## Installation
 
